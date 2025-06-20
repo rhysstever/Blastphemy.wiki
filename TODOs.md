@@ -1,5 +1,10 @@
 # TODOs
 
+Key  
+✅ - Done  
+⚠️ - In progress  
+❌ - TODO  
+
 ## Abilities
 | Name | Description | Functionality | Visuals | Notes | 
 | ---- | ----------- | ------------- | ------- | ----- |
