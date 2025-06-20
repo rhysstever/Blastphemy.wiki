@@ -1,11 +1,11 @@
 Key  
 ✅ - Done  
 ⚠️ - In progress  
-❌ - TODO  
+❌ - Not started  
 
 # Abilities
-| Name | Description | Functionality | Visuals | Notes | 
-| ---- | ----------- | ------------- | ------- | ----- |
+| Name | Description | Functionality | Visual | Notes | 
+| ---- | ----------- | ------------- | ------ | ----- |
 | Apocalypse | Strike all enemies with lightning | ✅ | ❌ | Needs animation of lightning strike, maybe particles? |
 | Brimstone | Large fiery chunks of coal rain from the sky | ✅ | ✅ | Sprite will need an update, not urgent | 
 | Excommunication | A wave damages and knocks back enemies | ❌ | ❌ |  | 
