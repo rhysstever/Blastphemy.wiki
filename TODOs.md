@@ -18,12 +18,25 @@ Key
 | Purge | A bolt of energy is fired in front of the player | ✅ | ✅ | | 
 | Scourge | A holy aura burns any nearby enemies | ✅ | ✅ | | 
 
+# Player 
+* Player sprite per level
+* Player sprite animations
+  * Idle
+  * Moving
+
 # Enemies
 * Enemy sprites
+* Enemy sprite animations
+  * Moving
+  * Dying
 * Different enemy types that give different amounts of xp
 * Progressively more enemies spawned
 * Enemies are not spawned in/outside walls
+* 2 Mini-bosses
+  * Drop an artifact when killed
+* End of game boss: Satan
 
 # Map
 * Background sprite(s)
 * Wall sprite(s)
+* Communion can be found picked up on the map
