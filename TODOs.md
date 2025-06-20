@@ -8,7 +8,7 @@ Key
 | ---- | ----------- | ------------- | ------- | ----- |
 | Apocalypse | Strike all enemies with lightning | ✅ | ❌ | Needs animation of lightning strike, maybe particles? |
 | Brimstone | Large fiery chunks of coal rain from the sky | ✅ | ✅ | Sprite will need an update, not urgent | 
-| Excommunication | A wave knocks back enemies | ❌ | ❌ |  | 
+| Excommunication | A wave damages and knocks back enemies | ❌ | ❌ |  | 
 | Exorcism | Drain's a nearby enemy's health | ❌ | ❌ | Prio's strongest within range, then closest | 
 | Heresy | Description ❌ | ❌ | ❌ |  | 
 | Immolation | Columns of fire shoot out from either side of the player | ✅ | ✅ | |
