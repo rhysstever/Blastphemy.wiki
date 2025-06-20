@@ -19,6 +19,11 @@ Key
 | Scourge | A holy aura burns any nearby enemies | ✅ | ✅ | | 
 
 # Enemies
-[ ] Enemy sprite
-[ ] Different enemy types
-[ ] Progressively more enemies spawned
+* Enemy sprites
+* Different enemy types that give different amounts of xp
+* Progressively more enemies spawned
+* Enemies are not spawned in/outside walls
+
+# Map
+* Background sprite(s)
+* Wall sprite(s)
