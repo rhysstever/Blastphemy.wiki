@@ -17,3 +17,8 @@ Key
 | Persecution | A nearby enemy is damaged and marked | ❌ | ❌ | Marked enemies take more damage, upgrades to mark more enemies | 
 | Purge | A bolt of energy is fired in front of the player | ✅ | ✅ | | 
 | Scourge | A holy aura burns any nearby enemies | ✅ | ✅ | | 
+
+# Enemies
+[ ] Enemy sprite
+[ ] Different enemy types
+[ ] Progressively more enemies spawned
