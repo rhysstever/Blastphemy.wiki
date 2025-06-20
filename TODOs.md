@@ -1,11 +1,9 @@
-# TODOs
-
 Key  
 ✅ - Done  
 ⚠️ - In progress  
 ❌ - TODO  
 
-## Abilities
+# Abilities
 | Name | Description | Functionality | Visuals | Notes | 
 | ---- | ----------- | ------------- | ------- | ----- |
 | Apocalypse | Strike all enemies with lightning | ✅ | ❌ | Needs animation of lightning strike, maybe particles? |
