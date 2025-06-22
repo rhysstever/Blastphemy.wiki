@@ -18,6 +18,20 @@ Key
 | Purge | A bolt of energy is fired in front of the player | ✅ | ✅ | | 
 | Scourge | A holy aura burns any nearby enemies | ✅ | ✅ | | 
 
+# Upgrades
+| Upgrade Stat Name | Upgrade Flavor Name |
+| ----------------- | ------------------- |
+| Health | Salvation |
+| Health Regen | Fasting | 
+| Damage | Righteous | 
+| Movement Speed | Pilgrimage | 
+| Cooldown Reduction | Piety |
+| Damage Resistance | Peace | 
+| Damage Reflection | Sacrifice | 
+| XP Multiplier | Prayer | 
+| Lives | Resurrection | 
+| Rerolls | Mercy | 
+
 # Player 
 * Player sprite per level (laity, deacon, priest, bishop, archbishop, cardinal, pope)
 * Player sprite animations
