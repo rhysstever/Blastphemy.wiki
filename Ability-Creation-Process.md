@@ -4,3 +4,4 @@
   b. Override Start() and Update()  
   c. Call `base.Start()` and `base.Update()` in both overrides
   d. In Start(), define `abilityType`, `abilityName`, `abilityDescription`, `flavorText`, `damage`, and `cooldown` variables
+3. TODO
