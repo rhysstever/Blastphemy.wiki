@@ -9,6 +9,7 @@
 4. If the ability shoots a projectile  
   a. Create a prefab object for the projectile  
   b. Create a MonoBehavior script for the projectile prefab that inherits from either `AbilityProjectile` or `DynamicAbilityProjectile` classes, depending on if it moves  
-  c. Set the collider of the prefab to be a trigger if it can pass through enemies  
-  d. Add a reference to the projectile prefab to the ability script on the Player object in the scene  
-  e. Override the `Cast()` method in the ability script and instantiate projectiles
+  c. If the projectile moves, give the prefab a Rigidbody2D and provide its script with a reference to the rigidbody  
+  d. Set the collider of the prefab to be a trigger if it can pass through enemies  
+  e. Add a reference to the projectile prefab to the ability script on the Player object in the scene  
+  f. Override the `Cast()` method in the ability script and instantiate projectiles
