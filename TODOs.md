@@ -19,10 +19,11 @@ Key
 | Scourge | A holy aura burns any nearby enemies | ✅ | ✅ | | 
 
 # Player 
-* Player sprite per level
+* Player sprite per level (laity, deacon, priest, bishop, archbishop, cardinal, pope)
 * Player sprite animations
   * Idle
   * Moving
+  * Dying (less needed)
 
 # Enemies
 * Enemy sprites
